@@ -99,7 +99,7 @@ html, body {
 
 /* Element customization */
 .block {
-    padding: 1.5rem;
+    padding: 1.5rem 0;
 }
 
 .small {
@@ -436,7 +436,7 @@ footer {
 
 @media (max-width: 550px) {
     .block {
-        padding: 1em;
+        padding: 1em 0;
     }
 
     section {
